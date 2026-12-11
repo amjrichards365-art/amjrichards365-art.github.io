@@ -1,0 +1,59 @@
+/* Simple stylesheet I made from scratch */
+/* Primary colors: baby blue and lemon yellow */
+
+body {
+    background-color: #cfe8f5;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    color: #1a5276;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+h2 {
+    color: #1a5276;
+    font-family: Georgia, serif;
+}
+
+p {
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav {
+    background-color: #89cff0;
+    padding: 10px;
+    text-align: center;
+}
+
+.nav a {
+    color: #1a5276;
+    margin: 0 10px;
+}
+
+.header {
+    background-color: #fff176;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.tableau {
+    background-color: #fff9c4;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}

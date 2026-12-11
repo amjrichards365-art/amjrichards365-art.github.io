@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Making Pie Crust</title>
+    <link rel="stylesheet" href="scratch.css">
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body id="top">
+
+    <!-- Link back to my professional pages -->
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="../resume.html">Resume</a>
+        <a href="#crust">Recipe</a>
+        <a href="#video">Video</a>
+        <a href="#tableau">Tableau Graph</a>
+    </div>
+
+    <!-- Div 1 -->
+    <div class="header">
+        <h1>Making Pie Crust</h1>
+        <p>Pie crust is super easy to make, although it can be tricky if you don't have the right temperatures or temperament.</p>
+        <img src="https://images.unsplash.com/photo-1621743478914-cc8a86d7e7b5?w=800" alt="Apple pie with lattice crust and red apples" width="600">
+    </div>
+
+    <!-- Div 2 -->
+    <div class="main" id="crust">
+        <h2>What You Need</h2>
+        <p>This recipe is from Sally's Baking Addiction. You only need 5 things:</p>
+        <ul>
+            <li>Flour</li>
+            <li>Salt</li>
+            <li>Cold butter</li>
+            <li>Vegetable shortening</li>
+            <li>Ice water</li>
+        </ul>
+
+        <h2>Recipe</h2>
+        <!-- Ordered list with an unordered list inside it -->
+        <ol>
+            <li>Mix the dry stuff
+                <ul>
+                    <li>2 1/2 cups flour</li>
+                    <li>1 teaspoon salt</li>
+                </ul>
+            </li>
+            <li>Add the cold butter
+                <ul>
+                    <li>6 Tablespoons cold butter and 2/3 cup cold shortening, cut into small pieces</li>
+                    <li>Mix until it looks like crumbs</li>
+                </ul>
+            </li>
+            <li>Add ice water
+                <ul>
+                    <li>1/2 cup ice water, a little at a time</li>
+                </ul>
+            </li>
+            <li>Chill the dough
+                <ul>
+                    <li>Wrap it up</li>
+                    <li>Chill it for 2 hours</li>
+                </ul>
+            </li>
+            <li>Roll it out
+                <ul>
+                    <li>Roll it on a floured table</li>
+                    <li>Put it in a pie pan</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h2 id="video">Example video from Sally's Baking Addiction.</h2>
+        <p>Video from Sally's Baking Addiction: Homemade Pie Crust.</p>
+        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mxy9Je2yYzk" title="Homemade Pie Crust | Sally's Baking" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p>Full recipe: <a href="https://sallysbakingaddiction.com/baking-basics-homemade-buttery-flaky-pie-crust/">Sally's Baking Addiction - Homemade Pie Crust</a></p>
+    </div>
+
+    <!-- Div 3 -->
+    <div class="tableau" id="tableau">
+        <h2>What's in the Crust? By Weight</h2>
+        <p>These are the %s from Sally's recipe. Flour is almost half the crust by weight:</p>
+        <ul>
+            <li>Flour - 48% - 315g</li>
+            <li>Vegetable shortening - 20% - 130g</li>
+            <li>Ice water - 18% - 120g</li>
+            <li>Butter - 13% - 85g</li>
+            <li>Salt - 1% - 1 teaspoon</li>
+        </ul>
+        <h2>Tableau Graph</h2>
+        <p>This is a live Tableau graph. You can click on it. It's a pie chart (get it?)</p>
+        <p>This one is "The Ultimate Hummus Recipe" by Hyejin Yoon. It shows a recipe by ingredients, like the pie crust list above. Try typing a different amount of chickpeas in it and the other ingredients change.</p>
+        <tableau-viz id="tableauViz"
+            src="https://public.tableau.com/views/Book1_15711808315770/Dashboard1"
+            height="700px" width="100%" toolbar="bottom" hide-tabs>
+        </tableau-viz>
+        <p><a href="#top">Back to top</a></p>
+        <p><a href="index.html">Back to Home</a></p>
+        <p><a href="../resume.html">Back to Resume</a></p>
+    </div>
+
+</body>
+</html>
