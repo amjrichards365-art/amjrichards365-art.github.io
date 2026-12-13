@@ -1,5 +1,6 @@
 body {
     font-family: Arial, sans-serif;
+    font-style: normal;
     margin: 40px;
     color: #222222;
     background-color: #f4f9fc;
@@ -20,5 +21,6 @@ h2 {
 }
 
 li {
+    font-style: normal;
     font-size: 14pt;
 }
