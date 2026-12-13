@@ -1,5 +1,5 @@
-/*this will apply to all li items*/
-li{
-    font-style: italic:
-    font-size: 14 pts
+body {
+    font-style: italic;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 14pt;
 }
