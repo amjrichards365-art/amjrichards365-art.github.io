@@ -1,5 +1,24 @@
 body {
-    font-style: italic;
-    font-family: "Times New Roman", Times, serif;
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    color: #222222;
+    background-color: #f4f9fc;
+}
+
+h1 {
+    text-align: center;
+    color: #1a5276;
+}
+
+.contact {
+    text-align: center;
+}
+
+h2 {
+    color: #1a5276;
+    border-bottom: 2px solid #89cff0;
+}
+
+li {
     font-size: 14pt;
 }
