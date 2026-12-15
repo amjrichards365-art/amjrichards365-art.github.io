@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Flip</title>
+    <link rel="stylesheet" href="coinflip.css">
+</head>
+<body id="top">
+
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="../resume.html">Resume</a>
+        <a href="scratch.html">Pie Crust</a>
+        <a href="#flip">Coin Flip</a>
+    </div>
+
+    <div class="header">
+        <h1>Coin Flip</h1>
+        <p>Can't decide? Flip a coin.</p>
+    </div>
+
+    <div class="main" id="flip">
+        <div class="coin" id="coin">?</div>
+        <p id="result">Click the button to flip.</p>
+        <button onclick="flipCoin()">Flip Coin</button>
+        <p>Heads: <span id="headsCount">0</span> | Tails: <span id="tailsCount">0</span></p>
+    </div>
+
+    <div class="footer">
+        <p><a href="#top">Back to top</a></p>
+        <p><a href="index.html">Back to Home</a></p>
+        <p><a href="scratch.html">Back to Pie Crust Page</a></p>
+    </div>
+
+    <script>
+        var heads = 0;
+        var tails = 0;
+
+        function flipCoin() {
+            var randomNumber = Math.random();
+
+            if (randomNumber < 0.5) {
+                document.getElementById("coin").innerHTML = "H";
+                document.getElementById("result").innerHTML = "Heads!";
+                heads = heads + 1;
+                document.getElementById("headsCount").innerHTML = heads;
+            } else {
+                document.getElementById("coin").innerHTML = "T";
+                document.getElementById("result").innerHTML = "Tails!";
+                tails = tails + 1;
+                document.getElementById("tailsCount").innerHTML = tails;
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+/* Coin flip page stylesheet */
+
+body {
+    background-color: #cfe8f5;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #1a5276;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+p {
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.nav {
+    background-color: #89cff0;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.nav a {
+    color: #1a5276;
+    margin: 0 10px;
+}
+
+.header {
+    background-color: #fff176;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.footer {
+    background-color: #fff9c4;
+    padding: 20px;
+    text-align: center;
+}
+
+.coin {
+    background-color: #fff176;
+    color: #1a5276;
+    font-family: Georgia, serif;
+    font-size: 60px;
+    width: 120px;
+    height: 120px;
+    line-height: 120px;
+    border-radius: 50%;
+    border: 4px solid #1a5276;
+    margin: 20px auto;
+}
+
+button {
+    background-color: #89cff0;
+    color: #1a5276;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
